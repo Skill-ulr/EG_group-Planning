@@ -1,0 +1,204 @@
+:root {
+  --subway-green: #008938;
+  --subway-yellow: #ffc20d;
+  --subway-dark-green: #006b2d;
+  --subway-light: #f8fff9;
+}
+
+body {
+  background-color: var(--subway-light);
+  font-family: Arial, sans-serif;
+}
+
+.subway-navbar {
+  background-color: var(--subway-green);
+}
+
+.navbar-brand,
+.navbar-text {
+  color: white !important;
+  font-weight: bold;
+}
+
+.pause-reminder {
+  font-size: 14px;
+  color: white !important;
+  font-weight: bold;
+  text-align: right;
+}
+
+.brand-logo {
+  height: 42px;
+  width: auto;
+  background-color: white;
+  border-radius: 6px;
+  padding: 3px;
+}
+
+.sidebar {
+  min-height: 100vh;
+  background-color: var(--subway-dark-green);
+  color: white;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 12px 20px;
+  font-weight: 500;
+}
+
+.sidebar a i {
+  margin-right: 6px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background-color: var(--subway-yellow);
+  color: #222;
+}
+
+.dashboard-card {
+  border: none;
+  border-left: 6px solid var(--subway-green);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h2 {
+  color: var(--subway-green);
+  font-weight: bold;
+}
+
+.card-header-subway {
+  background-color: var(--subway-green);
+  color: white;
+  font-weight: bold;
+}
+
+.btn-subway {
+  background-color: var(--subway-yellow);
+  color: #222;
+  font-weight: bold;
+  border: none;
+}
+
+.btn-subway:hover {
+  background-color: #e6ad00;
+  color: #222;
+}
+
+.btn-green {
+  background-color: var(--subway-green);
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+.btn-green:hover {
+  background-color: var(--subway-dark-green);
+  color: white;
+}
+
+table th {
+  background-color: var(--subway-green) !important;
+  color: white !important;
+  text-align: center;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+table td {
+  vertical-align: middle;
+  text-align: center;
+  min-width: 120px;
+}
+
+.employee-name {
+  color: var(--subway-green);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.shift-badge {
+  display: block;
+  background-color: var(--subway-yellow);
+  color: #222;
+  border-radius: 8px;
+  padding: 6px;
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.shift-poste {
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.empty-cell {
+  color: #999;
+}
+
+.current-week {
+  background-color: #fff3b0 !important;
+}
+
+.current-week-header {
+  background-color: var(--subway-yellow) !important;
+  color: #222 !important;
+}
+
+.current-day {
+  background-color: #d9f0df !important;
+  border: 3px solid var(--subway-green) !important;
+}
+
+.current-day-header {
+  background-color: var(--subway-yellow) !important;
+  color: #222 !important;
+}
+
+@media (max-width: 768px) {
+  .pause-reminder {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-top: 8px;
+    font-size: 12px;
+  }
+}
+
+@media print {
+  .sidebar,
+  .navbar,
+  .form-section,
+  .btn,
+  .no-print {
+    display: none !important;
+  }
+
+  .col-md-10 {
+    width: 100% !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  table {
+    font-size: 11px;
+  }
+
+  body.print-dashboard .sidebar,
+  body.print-dashboard .navbar,
+  body.print-dashboard .no-print,
+  body.print-dashboard .dashboard-card .btn {
+    display: none !important;
+  }
+
+  body.print-dashboard .col-md-10 {
+    width: 100% !important;
+  }
+}
